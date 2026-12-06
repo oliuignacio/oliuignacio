@@ -1,67 +1,33 @@
-Ignacio Oliú - Full Stack Developer
-=====================================
+# Ignacio Oliú
 
-About me
----------------------------------------------------
+Full-stack developer in Barcelona. I build manufacturing execution systems (MES): the software between the ERP and the PLCs on an assembly line.
 
-**Full-Stack Developer. I build the manufacturing software that runs factories.**
-Barcelona, Spain.
+Since 2023 I have been building the MES at [Wallbox](https://wallbox.com/) and the production systems of its Barcelona and Arlington plants. Since March 2026 I also lead its technical direction: the roadmap, engineering standards, code review and onboarding.
 
-I work across the stack in TypeScript, and down to the hardware on the production floor. At [Wallbox](https://wallbox.com/) I build and lead the manufacturing execution system (MES) behind EV-charger production: the apps operators use on the line, the services that talk to factory hardware, the integrations with ERP and telecom, and the on-premise infrastructure it all runs on.
+**Portfolio: [oliuignacio.com](https://oliuignacio.com/en/)**
 
-<a href="https://wallbox.com/" target="_blank"><img src="https://images.squarespace-cdn.com/content/v1/63f5fd961b3f7f6f4806a6c7/79c6f25e-89d2-419f-8e3f-b8aacb6cc333/WBX_Brand_Black.png?format=1500w#gh-light-mode-only" width="150" alt="Wallbox" /></a>
+## What I work on
 
-Promoted in March 2026. I own the technical direction and the 2026 roadmap of the system, set engineering standards, review the team's work, and onboard and mentor developers.
+- **Plant floor.** Recipes for Siemens S7 PLCs over OPC UA, request and reply messaging with the stations over MQTT, RFID readers over raw TCP.
+- **Production data.** Work orders and recipes synced with the ERP (NetSuite), traceability by serial number, end-of-line testing and firmware flashing.
+- **Labels.** A label editor and the print chain to industrial Zebra printers: barcodes and QR codes for chargers, subassemblies and packaging.
+- **Configuration.** From hand-written SQL to an API with drafts and revert, and an LLM agent that works through it with MCP.
+- **Operations.** Plant monitoring and restart after a power cut, on-premise Proxmox and Docker in each plant, GitLab CI, and deployments for lines that cannot stop.
 
-My path here was not the standard one. I started in electrical engineering and spent several years in energy and industrial operations before moving into software. That is why I am comfortable on both sides of the wall: PLCs, RFID and industrial printers on one side, distributed services and web apps on the other.
+## On the site
 
-Skills & Technologies
---------------------------------------------------
+- [What is an MES? Explained with a 3D factory line](https://oliuignacio.com/en/what-is-an-mes/)
+- [Projects](https://oliuignacio.com/en/projects/): MQTT between stations and the MES, a live line over OPC UA, the LLM agent, label printing and predictive maintenance for end-of-line testing.
+- [How I built this portfolio, no framework](https://oliuignacio.com/en/this-site/)
 
-**Manufacturing execution system.** Multi-service architecture: central Node/Express API plus satellite services for hardware integration, PostgreSQL, Redis, Docker, deployed on-premise per factory.
+## Stack
 
-**Backend.** Built two services from scratch and own them end to end: an RFID-reader integration service (raw TCP to REST, tracking carriers and serial IDs across the line) and an ERP work-order and recipe sync service.
+- **Languages:** TypeScript, JavaScript, SQL
+- **Server:** Node.js, Express, PostgreSQL, Redis
+- **Interface:** Angular and Ionic, React, Vue
+- **Plant floor:** OPC UA with Siemens S7 PLCs, MQTT, RFID, CUPS
+- **Infrastructure:** Docker, Proxmox, nginx, GitLab CI, AWS
 
-**Frontend.** Primary developer on the operator-facing apps in Angular and Ionic: production-line screens, planning and plant-overview dashboards, end-of-line quality checks, recipe and configuration management.
+## Contact
 
-**Hardware integration.** PLC communication over MQTT, RFID readers over raw TCP, end-of-line testing and firmware flashing flows.
-
-**Label engine.** Dynamic label generation for industrial Zebra printers, barcodes and QR across chargers, subassemblies and packaging, with per-product configuration.
-
-**System integrations.** NetSuite (ERP) work-order and recipe sync, 4G SIM activation for connected chargers.
-
-**Infrastructure and delivery.** On-premise Proxmox environments running the company's on-prem services, high availability setup, Docker, Nginx, GitLab CI/CD pipelines, deployment and rollback flows for production lines that cannot afford downtime.
-
-**Reliability and observability.** Structured logging and message-flow tracing, MQTT delay tracking, database optimization work that eliminated tens of millions of redundant queries. Leading the migration from legacy startup-era code to enterprise patterns.
-
-Stack
---------------------------------------------------
-
-**Languages** TypeScript, JavaScript, SQL
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=ts,js,postgres" alt="TypeScript, JavaScript, SQL" /></a>
-
-**Backend** Node.js, Express, PostgreSQL, Sequelize, Redis, MQTT, Socket.IO, REST APIs
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=nodejs,express,postgres,sequelize,redis,socketio" alt="Node.js, Express, PostgreSQL, Sequelize, Redis, Socket.IO" /></a>
-
-**Frontend** Angular, React, Vue
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=angular,react,vue" alt="Angular, React, Vue" /></a>
-
-**Infrastructure** Docker, Proxmox, Nginx, GitLab CI/CD, AWS
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=docker,nginx,gitlab,aws,linux" alt="Docker, Nginx, GitLab, AWS, Linux" /></a>
-
-**Testing** Jest, Supertest, Cypress
-
-<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=jest,cypress" alt="Jest, Cypress" /></a>
-
-**Domain** Manufacturing execution systems (MES), PLC and hardware integration, RFID, industrial label printing, end-of-line testing, ERP integration
-
-Contact
---------------------------------------------------
-
-- Email: [oliuignacio@gmail.com](mailto:oliuignacio@gmail.com)
-- LinkedIn: [ignacio-oliu](https://www.linkedin.com/in/ignacio-oliu/)
-- Based in Barcelona. Open to EU remote and international roles.
+[LinkedIn](https://www.linkedin.com/in/ignacio-oliu/) · oliuignacio@gmail.com
