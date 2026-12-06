@@ -2,7 +2,7 @@
 
 Full-stack developer in Barcelona. I build manufacturing execution systems (MES): the software between the ERP and the PLCs on an assembly line.
 
-Since 2023 I have been building the MES at [Wallbox](https://wallbox.com/) and the production systems of its Barcelona and Arlington plants. Since March 2026 I also lead its technical direction: the roadmap, engineering standards, code review and onboarding.
+Since 2023 I have been building the MES at [Wallbox](https://wallbox.com/) and the production systems of its Barcelona and Arlington plants. Since January 2026 I also lead its technical direction: the roadmap, engineering standards, code review and onboarding.
 
 **Portfolio: [oliuignacio.com](https://oliuignacio.com/en/)**
 
